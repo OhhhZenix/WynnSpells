@@ -2,6 +2,11 @@
 
 All the changes in WynnSpells.
 
+## Release 3.5.0
+
+- Move to MC 26.4
+- Update dependencies versions
+
 ## Release 3.4.1 & 2.6.1
 
 - Fix threading issues
